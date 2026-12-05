@@ -115,3 +115,8 @@ def predict_diabetes(data: DiabetesInput):
             "medical assessment."
         ),
     )
+
+
+
+
+    
